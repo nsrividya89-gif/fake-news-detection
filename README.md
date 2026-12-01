@@ -6,7 +6,7 @@ An AI-powered Fake News Detection Web Application that identifies misinformation
 
 🌐 Live Demo
 
-👉 https://siddhi7921-fake-news-detector-app-avntxy.streamlit.app/#analysis-result
+👉 https://nsrividya89-fake-news-detector-app-avntxy.streamlit.app/#analysis-result
 
 ⏳ Note: The app may take a few seconds to load initially due to model initialization.
 
@@ -157,7 +157,7 @@ Explainable AI heatmaps
 Siddhinath Chakraborty
 CSE (AI & ML) | Hackathon Project 🇮🇳
 
-GitHub: https://github.com/siddhi7921
+GitHub: https://github.com/nsrividya89
 
 📜 License
 
