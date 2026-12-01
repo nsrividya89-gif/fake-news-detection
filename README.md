@@ -154,8 +154,8 @@ Explainable AI heatmaps
 
 👨‍💻 Developer
 
-Siddhinath Chakraborty
-CSE (AI & ML) | Hackathon Project 🇮🇳
+S N Srividya
+ISE | Mini Project
 
 GitHub: https://github.com/nsrividya89
 
